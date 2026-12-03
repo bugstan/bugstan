@@ -19,20 +19,20 @@
   <svg x="20" y="68" width="440" height="10" viewBox="0 0 440 10">
     <clipPath id="bar-clip"><rect x="0" y="0" width="440" height="10" rx="5" /></clipPath>
     <g clip-path="url(#bar-clip)">
-      <rect x="0.00" y="0" width="149.02" height="10" fill="#4F5D95" />
-<rect x="149.02" y="0" width="132.01" height="10" fill="#3178c6" />
-<rect x="281.03" y="0" width="49.21" height="10" fill="#8b949e" />
-<rect x="330.24" y="0" width="48.09" height="10" fill="#00ADD8" />
-<rect x="378.33" y="0" width="27.67" height="10" fill="#A97BFF" />
-<rect x="406.00" y="0" width="13.08" height="10" fill="#b07219" />
-<rect x="419.07" y="0" width="10.57" height="10" fill="#f1e05a" />
+      <rect x="0.00" y="0" width="149.08" height="10" fill="#4F5D95" />
+<rect x="149.08" y="0" width="131.98" height="10" fill="#3178c6" />
+<rect x="281.06" y="0" width="49.20" height="10" fill="#8b949e" />
+<rect x="330.26" y="0" width="48.08" height="10" fill="#00ADD8" />
+<rect x="378.34" y="0" width="27.66" height="10" fill="#A97BFF" />
+<rect x="406.00" y="0" width="13.07" height="10" fill="#b07219" />
+<rect x="419.08" y="0" width="10.57" height="10" fill="#f1e05a" />
 <rect x="429.64" y="0" width="10.36" height="10" fill="#8b949e" />
     </g>
   </svg>
 
         <circle cx="28" cy="104" r="5" fill="#4F5D95" />
         <text x="41" y="108" class="language">PHP</text>
-        <text x="216" y="108" class="percent">33.87%</text>
+        <text x="216" y="108" class="percent">33.88%</text>
 
         <circle cx="260" cy="104" r="5" fill="#3178c6" />
         <text x="273" y="108" class="language">TypeScript</text>
