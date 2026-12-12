@@ -19,12 +19,12 @@
   <svg x="20" y="68" width="440" height="10" viewBox="0 0 440 10">
     <clipPath id="bar-clip"><rect x="0" y="0" width="440" height="10" rx="5" /></clipPath>
     <g clip-path="url(#bar-clip)">
-      <rect x="0.00" y="0" width="146.40" height="10" fill="#4F5D95" />
-<rect x="146.40" y="0" width="132.51" height="10" fill="#3178c6" />
-<rect x="278.92" y="0" width="50.57" height="10" fill="#00ADD8" />
-<rect x="329.49" y="0" width="49.69" height="10" fill="#8b949e" />
+      <rect x="0.00" y="0" width="146.41" height="10" fill="#4F5D95" />
+<rect x="146.41" y="0" width="132.50" height="10" fill="#3178c6" />
+<rect x="278.91" y="0" width="50.57" height="10" fill="#00ADD8" />
+<rect x="329.48" y="0" width="49.70" height="10" fill="#8b949e" />
 <rect x="379.18" y="0" width="26.78" height="10" fill="#A97BFF" />
-<rect x="405.95" y="0" width="12.65" height="10" fill="#b07219" />
+<rect x="405.96" y="0" width="12.65" height="10" fill="#b07219" />
 <rect x="418.61" y="0" width="10.86" height="10" fill="#f1e05a" />
 <rect x="429.47" y="0" width="10.53" height="10" fill="#3572A5" />
     </g>
@@ -32,11 +32,11 @@
 
         <circle cx="28" cy="104" r="5" fill="#4F5D95" />
         <text x="41" y="108" class="language">PHP</text>
-        <text x="216" y="108" class="percent">33.27%</text>
+        <text x="216" y="108" class="percent">33.28%</text>
 
         <circle cx="260" cy="104" r="5" fill="#3178c6" />
         <text x="273" y="108" class="language">TypeScript</text>
-        <text x="448" y="108" class="percent">30.12%</text>
+        <text x="448" y="108" class="percent">30.11%</text>
 
         <circle cx="28" cy="130" r="5" fill="#00ADD8" />
         <text x="41" y="134" class="language">Go</text>
