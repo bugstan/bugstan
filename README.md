@@ -1,6 +1,6 @@
 # 👋 Hi, I'm bugstan
 
-I build and maintain open-source tools at [N2NS Lab](https://github.com/n2ns).
+I founded and maintain [N2NS Lab](https://github.com/n2ns), an independent open-source lab.
 I focus on AI coding agents, editor extensions, and desktop automation.
 
 ## Selected projects
