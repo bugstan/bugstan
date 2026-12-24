@@ -8,7 +8,7 @@ I focus on AI coding agents, editor extensions, and desktop automation.
 - **[n2n-nexus](https://github.com/n2ns/n2n-nexus)** lets coding agents in different editors share tasks and messages across machines.
 - **[Antigravity Panel](https://github.com/n2ns/antigravity-panel)** shows model quotas, usage trends, and conversation context inside Google Antigravity.
 - **[PairDock](https://github.com/n2ns/pairdock)** pairs Logitech mice and keyboards with a receiver and lets you remap buttons.
-- **[HyperHand](https://github.com/n2ns/hyper-hand)** lets an AI agent test software in a Windows VM and restore a Hyper-V checkpoint afterward.
+- **[HyperHand](https://github.com/n2ns/hyperhand)** lets an AI agent test software in a Windows VM and restore a Hyper-V checkpoint afterward.
 - **[Laravel SaaS Kit](https://github.com/n2ns/laravel-saas-kit)** adds a product site, Stripe billing, and an admin panel to a fresh Laravel app.
 
 ---
