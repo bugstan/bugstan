@@ -19,28 +19,28 @@
   <svg x="20" y="68" width="440" height="10" viewBox="0 0 440 10">
     <clipPath id="bar-clip"><rect x="0" y="0" width="440" height="10" rx="5" /></clipPath>
     <g clip-path="url(#bar-clip)">
-      <rect x="0.00" y="0" width="148.14" height="10" fill="#3178c6" />
-<rect x="148.14" y="0" width="131.72" height="10" fill="#4F5D95" />
-<rect x="279.86" y="0" width="50.86" height="10" fill="#00ADD8" />
-<rect x="330.72" y="0" width="47.82" height="10" fill="#8b949e" />
-<rect x="378.54" y="0" width="25.61" height="10" fill="#A97BFF" />
-<rect x="404.15" y="0" width="13.12" height="10" fill="#f1e05a" />
-<rect x="417.27" y="0" width="12.10" height="10" fill="#b07219" />
-<rect x="429.37" y="0" width="10.63" height="10" fill="#3572A5" />
+      <rect x="0.00" y="0" width="151.16" height="10" fill="#3178c6" />
+<rect x="151.16" y="0" width="126.90" height="10" fill="#4F5D95" />
+<rect x="278.06" y="0" width="54.71" height="10" fill="#00ADD8" />
+<rect x="332.77" y="0" width="47.84" height="10" fill="#8b949e" />
+<rect x="380.61" y="0" width="24.72" height="10" fill="#A97BFF" />
+<rect x="405.32" y="0" width="12.79" height="10" fill="#f1e05a" />
+<rect x="418.11" y="0" width="11.68" height="10" fill="#b07219" />
+<rect x="429.79" y="0" width="10.21" height="10" fill="#3572A5" />
     </g>
   </svg>
 
         <circle cx="28" cy="104" r="5" fill="#3178c6" />
         <text x="41" y="108" class="language">TypeScript</text>
-        <text x="216" y="108" class="percent">33.67%</text>
+        <text x="216" y="108" class="percent">34.36%</text>
 
         <circle cx="260" cy="104" r="5" fill="#4F5D95" />
         <text x="273" y="108" class="language">PHP</text>
-        <text x="448" y="108" class="percent">29.94%</text>
+        <text x="448" y="108" class="percent">28.84%</text>
 
         <circle cx="28" cy="130" r="5" fill="#00ADD8" />
         <text x="41" y="134" class="language">Go</text>
-        <text x="216" y="134" class="percent">11.56%</text>
+        <text x="216" y="134" class="percent">12.43%</text>
 
         <circle cx="260" cy="130" r="5" fill="#8b949e" />
         <text x="273" y="134" class="language">Dart</text>
@@ -48,17 +48,17 @@
 
         <circle cx="28" cy="156" r="5" fill="#A97BFF" />
         <text x="41" y="160" class="language">Kotlin</text>
-        <text x="216" y="160" class="percent">5.82%</text>
+        <text x="216" y="160" class="percent">5.62%</text>
 
         <circle cx="260" cy="156" r="5" fill="#f1e05a" />
         <text x="273" y="160" class="language">JavaScript</text>
-        <text x="448" y="160" class="percent">2.98%</text>
+        <text x="448" y="160" class="percent">2.91%</text>
 
         <circle cx="28" cy="182" r="5" fill="#b07219" />
         <text x="41" y="186" class="language">Java</text>
-        <text x="216" y="186" class="percent">2.75%</text>
+        <text x="216" y="186" class="percent">2.65%</text>
 
         <circle cx="260" cy="182" r="5" fill="#3572A5" />
         <text x="273" y="186" class="language">Python</text>
-        <text x="448" y="186" class="percent">2.42%</text>
+        <text x="448" y="186" class="percent">2.32%</text>
 </svg>
